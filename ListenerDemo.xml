@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MySuite">
+  <listeners>
+    <listener class-name="Day26.MyTestListener"/>
+  </listeners>
+  <test name="DemoTest">
+    <classes>
+      <class name="Day26.DemoTest"/>
+    </classes>
+  </test>
+</suite>

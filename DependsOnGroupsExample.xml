@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="MySuite" parallel="false">
+
+    <parameter name="browserName" value="chrome"/>
+    <parameter name="url" value="https://opensource-demo.orangehrmlive.com/"/>
+
+    <test name="Smoke+Regression">
+        <classes>
+            <class name="Day23.Practice_DemoShop"/>
+            <class name="Day23.SmokeTesting"/>
+            <class name="Day23.DependsOnGroupsExample"/>
+            <class name="Day23.OrangeHRMTests"/>
+        </classes>
+    </test>
+
+</suite>
